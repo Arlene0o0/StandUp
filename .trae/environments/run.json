@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "defaultActionId": "standup",
+  "actions": [
+    {
+      "id": "standup",
+      "name": "起身 · 久坐提醒",
+      "command": "./script/build_and_run.sh --verify",
+      "cwd": ".",
+      "background": false,
+      "source": "agent",
+      "open": {
+        "type": "terminal"
+      }
+    }
+  ]
+}
