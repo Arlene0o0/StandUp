@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="560" viewBox="0 0 1040 560" role="img" aria-labelledby="title desc">
+  <title id="title">起身菜单栏浮窗操作示意图</title>
+  <desc id="desc">点击菜单栏人物图标，查看倒计时和状态，使用打开设置、现在活动及退出起身三个操作。</desc>
+  <defs><style>text{font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;fill:#203b3b}.muted{fill:#657d7b}.label{font-size:17px}.small{font-size:14px}.note{font-size:18px}</style></defs>
+  <rect width="1040" height="560" rx="24" fill="#eff6f3"/>
+  <text x="40" y="48" font-size="25" font-weight="700">关闭设置后，从菜单栏继续使用</text>
+  <text x="40" y="76" class="muted label">菜单栏浮窗 · 操作示意图（非实际尺寸）</text>
+  <rect x="40" y="113" width="540" height="392" rx="14" fill="#dcece5" stroke="#cadbd3"/>
+  <path d="M54 113h512a14 14 0 0 1 14 14v18H40v-18a14 14 0 0 1 14-14" fill="#f5f8f6"/>
+  <text x="57" y="135" class="small">　访达　文件　编辑</text>
+  <rect x="407" y="116" width="27" height="26" rx="6" fill="#d8e8e1"/>
+  <circle cx="420" cy="121" r="3" fill="#203b3b"/><path d="M419 127l-5 5m5-5 5 4m-5-4 1 8-5 5m5-5 5 5" stroke="#203b3b" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <text x="452" y="135" class="small">周一 09:30</text>
+  <path d="M413 162l8-10 8 10" fill="#fff" stroke="#cddbd5"/>
+  <rect x="272" y="160" width="294" height="315" rx="12" fill="#fff" stroke="#cddbd5"/>
+  <text x="291" y="190" class="small muted">下次提醒</text>
+  <text x="291" y="227" font-size="32" font-weight="500">32:18</text>
+  <text x="291" y="256" class="label muted">正在累计久坐时间</text>
+  <path d="M291 288h256" stroke="#dce5e0"/>
+  <rect x="291" y="303" width="256" height="35" rx="6" fill="#f5f7f6" stroke="#d5dfda"/><text x="307" y="326" class="label">打开设置</text>
+  <rect x="291" y="349" width="256" height="35" rx="6" fill="#f5f7f6" stroke="#d5dfda"/><text x="307" y="372" class="label">现在活动 5 分钟</text>
+  <path d="M291 399h256" stroke="#dce5e0"/>
+  <rect x="291" y="415" width="256" height="35" rx="6" fill="#f5f7f6" stroke="#d5dfda"/><text x="307" y="438" class="label">退出起身</text>
+  <g stroke="#168e7f" fill="none" stroke-width="2"><path d="M421 116v-18h210v29"/><path d="M547 218h84"/><path d="M547 321h84"/><path d="M547 367h84"/><path d="M547 432h84"/></g>
+  <g fill="#087f72"><circle cx="649" cy="127" r="5"/><circle cx="649" cy="218" r="5"/><circle cx="649" cy="321" r="5"/><circle cx="649" cy="367" r="5"/><circle cx="649" cy="432" r="5"/></g>
+  <text x="670" y="133" class="note" font-weight="700">点击人物图标打开浮窗</text>
+  <text x="670" y="224" class="note" font-weight="700">查看倒计时和当前状态</text>
+  <text x="670" y="251" class="muted label">休息中会显示「休息剩余」</text>
+  <text x="670" y="327" class="note">重新打开设置窗口</text>
+  <text x="670" y="373" class="note">提前开始一次完整休息</text>
+  <text x="670" y="438" class="note">退出应用，停止累计</text>
+  <text x="40" y="538" class="muted small">休息期间，打开设置、手动休息和退出按钮禁用；音视频输入占用时也不能手动开始休息。</text>
+</svg>

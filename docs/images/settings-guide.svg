@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="660" viewBox="0 0 1040 660" role="img" aria-labelledby="title desc">
+  <title id="title">起身设置窗口操作示意图</title>
+  <desc id="desc">调整提醒间隔和活动时长，点击保存。恢复默认后也需要保存，手动活动使用已保存的时长。</desc>
+  <defs>
+    <style>text{font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;fill:#203b3b}.muted{fill:#657d7b}.green{fill:#087f72}.white{fill:#fff}.label{font-size:17px}.small{font-size:14px}.note{font-size:18px}.num{font-size:16px;font-weight:700;fill:#fff}</style>
+  </defs>
+  <rect width="1040" height="660" rx="24" fill="#eff6f3"/>
+  <text x="40" y="48" font-size="25" font-weight="700">先选时间，再点击保存</text>
+  <text x="40" y="76" class="muted label">设置窗口 · 操作示意图</text>
+  <rect x="40" y="105" width="570" height="510" rx="16" fill="#fff" stroke="#ccdcd6"/>
+  <path d="M56 105h538a16 16 0 0 1 16 16v20H40v-20a16 16 0 0 1 16-16" fill="#e6eeeb"/>
+  <circle cx="61" cy="124" r="5" fill="#f07b70"/><circle cx="80" cy="124" r="5" fill="#e8bd54"/><circle cx="99" cy="124" r="5" fill="#6cc391"/>
+  <text x="251" y="129" class="small muted">起身 · 久坐提醒</text>
+  <rect x="65" y="165" width="46" height="46" rx="12" fill="#def1e9"/>
+  <circle cx="88" cy="177" r="4" fill="#087f72"/><path d="M87 185l-7 10m7-10 7 9m-7-9 2 11-6 10m6-10 7 9" fill="none" stroke="#087f72" stroke-width="3" stroke-linecap="round"/>
+  <text x="125" y="184" font-size="28" font-weight="700">起身</text>
+  <text x="125" y="209" class="muted label">让活动成为工作的一部分</text>
+  <rect x="65" y="231" width="520" height="137" rx="10" fill="#f6f9f7" stroke="#dce6e1"/>
+  <text x="83" y="260" class="muted label">距离下次活动</text>
+  <text x="83" y="309" font-size="46" font-weight="500">45:00</text>
+  <text x="83" y="337" class="label">正在累计久坐时间</text>
+  <text x="325" y="337" class="small muted">未检测到音视频输入占用</text>
+  <text x="83" y="404" class="label">每累计 45 分钟提醒一次</text>
+  <rect x="530" y="383" width="40" height="30" rx="6" fill="#f3f6f4" stroke="#cbd8d2"/>
+  <text x="543" y="394" class="small">＋</text><text x="543" y="409" class="small">−</text>
+  <text x="83" y="446" class="label">每次活动 5 分钟</text>
+  <rect x="530" y="425" width="40" height="30" rx="6" fill="#f3f6f4" stroke="#cbd8d2"/>
+  <text x="543" y="436" class="small">＋</text><text x="543" y="451" class="small">−</text>
+  <rect x="83" y="475" width="82" height="36" rx="7" fill="#087f72"/><text x="106" y="499" class="white label">保存</text>
+  <rect x="177" y="475" width="108" height="36" rx="7" fill="#f4f7f5" stroke="#d0ddd6"/><text x="197" y="499" class="label">恢复默认</text>
+  <rect x="379" y="475" width="191" height="36" rx="7" fill="#f4f7f5" stroke="#d0ddd6"/><text x="405" y="499" class="label">现在活动 5 分钟</text>
+  <text x="83" y="545" class="small muted">屏保、熄屏、锁屏和睡眠期间不累计久坐时间</text>
+  <text x="83" y="570" class="small muted">麦克风或摄像头使用期间延后提醒</text>
+  <text x="83" y="595" class="small muted">休息期间可以熄屏，倒计时仍继续</text>
+  <g fill="none" stroke="#168e7f" stroke-width="2"><path d="M570 398h60V228h24"/><path d="M570 440h65V335h19"/><path d="M83 493H52v121h578V451h24"/></g>
+  <circle cx="675" cy="228" r="16" fill="#087f72"/><text x="670" y="234" class="num">1</text>
+  <text x="703" y="234" class="note" font-weight="700">选择提醒间隔</text>
+  <text x="703" y="266" class="muted label">默认 45 分钟，可选 1～180 分钟</text>
+  <circle cx="675" cy="335" r="16" fill="#087f72"/><text x="670" y="341" class="num">2</text>
+  <text x="703" y="341" class="note" font-weight="700">选择活动时长</text>
+  <text x="703" y="373" class="muted label">默认 5 分钟，可选 1～60 分钟</text>
+  <circle cx="675" cy="451" r="16" fill="#087f72"/><text x="670" y="457" class="num">3</text>
+  <text x="703" y="457" class="note" font-weight="700">点击「保存」生效</text>
+  <text x="703" y="489" class="muted label">恢复默认后，也需要点击保存</text>
+  <text x="665" y="558" class="green label">提前休息：点击「现在活动 N 分钟」</text>
+  <text x="665" y="585" class="muted small">N 使用已经保存的活动时长</text>
+</svg>

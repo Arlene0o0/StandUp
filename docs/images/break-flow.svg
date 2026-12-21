@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="650" viewBox="0 0 1040 650" role="img" aria-labelledby="title desc">
+  <title id="title">起身休息流程示意图</title>
+  <desc id="desc">默认累计四十五分钟久坐后进入五分钟休息，休息结束自动清零进入下一轮。锁屏超过三十分钟后重新累计；音视频输入占用时延后提醒。</desc>
+  <defs><style>text{font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;fill:#203b3b}.muted{fill:#657d7b}.label{font-size:17px}.small{font-size:14px}.green{fill:#087f72}</style></defs>
+  <rect width="1040" height="650" rx="24" fill="#eff6f3"/>
+  <text x="40" y="48" font-size="25" font-weight="700">到点起身，休息结束自动进入下一轮</text>
+  <text x="40" y="76" class="muted label">休息流程 · 示意图（以默认 45 / 5 分钟为例）</text>
+  <rect x="40" y="111" width="276" height="106" rx="14" fill="#fff" stroke="#ccded5"/>
+  <text x="62" y="145" class="label" font-weight="700">① 累计久坐</text>
+  <text x="62" y="177" class="label">屏幕和会话正常时累计</text>
+  <text x="62" y="199" class="small muted">默认累计 45 分钟后提醒</text>
+  <rect x="382" y="111" width="276" height="106" rx="14" fill="#e0f2ea" stroke="#a5d2bf"/>
+  <text x="404" y="145" class="label" font-weight="700">② 全屏休息</text>
+  <text x="404" y="177" class="label">离开座位，走一走或伸展</text>
+  <text x="404" y="199" class="small muted">默认 5 分钟，不能提前结束</text>
+  <rect x="724" y="111" width="276" height="106" rx="14" fill="#fff" stroke="#ccded5"/>
+  <text x="746" y="145" class="label" font-weight="700">③ 自动进入下一轮</text>
+  <text x="746" y="177" class="label">提示关闭，久坐累计清零</text>
+  <text x="746" y="199" class="small muted">屏幕恢复正常后继续累计</text>
+  <g fill="none" stroke="#168e7f" stroke-width="2.5"><path d="M326 164h42m-8-7 8 7-8 7"/><path d="M668 164h42m-8-7 8 7-8 7"/></g>
+  <rect x="40" y="246" width="590" height="340" rx="14" fill="#fff" stroke="#ccdcd6"/>
+  <circle cx="335" cy="283" r="7" fill="#087f72"/><path d="M333 299l-17 17m17-17 17 15m-17-15 5 25-14 21m14-21 18 18" fill="none" stroke="#087f72" stroke-width="5" stroke-linecap="round"/>
+  <text x="335" y="382" text-anchor="middle" font-size="30" font-weight="600">该起身活动了</text>
+  <text x="335" y="456" text-anchor="middle" font-size="68" font-weight="300">04:32</text>
+  <text x="335" y="491" text-anchor="middle" class="label muted">离开座位，走一走、伸展身体，让眼睛休息。</text>
+  <rect x="185" y="514" width="300" height="5" rx="2.5" fill="#e5eeea"/><rect x="185" y="514" width="28" height="5" rx="2.5" fill="#087f72"/>
+  <text x="335" y="551" text-anchor="middle" class="label">满 5 分钟后自动结束，开始下一轮久坐计时</text>
+  <text x="335" y="576" text-anchor="middle" class="small muted">熄屏不影响休息倒计时</text>
+  <text x="663" y="283" font-size="20" font-weight="700">三个使用规则</text>
+  <text x="663" y="325" class="label green" font-weight="700">休息期间可以锁屏或熄屏</text>
+  <text x="663" y="353" class="label muted">倒计时继续，满时自动结束。</text>
+  <path d="M663 376h337" stroke="#cfddd5"/>
+  <text x="663" y="407" class="label green" font-weight="700">单次锁屏超过 30 分钟</text>
+  <text x="663" y="435" class="label muted">解锁后重新累计久坐时间。</text>
+  <text x="663" y="459" class="small muted">需应用持续运行；恰好 30 分钟不重置。</text>
+  <path d="M663 481h337" stroke="#cfddd5"/>
+  <text x="663" y="514" class="label green" font-weight="700">麦克风或摄像头占用时延后提醒</text>
+  <text x="663" y="542" class="label muted">休息中开始使用设备会隐藏提示，</text>
+  <text x="663" y="568" class="label muted">本轮休息倒计时仍继续。</text>
+  <text x="40" y="626" class="small muted">应用不检测人体动作；图中时间为示例，实际提醒间隔和休息时长以保存的设置为准。</text>
+</svg>
