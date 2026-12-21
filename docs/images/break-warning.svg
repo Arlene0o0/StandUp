@@ -1,10 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="150" viewBox="0 0 1040 150" role="img" aria-labelledby="title desc">
-  <title id="title">休息期间禁止操作电脑</title>
-  <desc id="desc">休息期间禁止操作电脑，包括切换桌面／屏幕、切换应用等操作。请离开座位活动，等待倒计时结束后再继续使用。</desc>
-  <rect x="1" y="1" width="1038" height="148" rx="14" fill="#fff4f4" stroke="#efb4b4" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="245" viewBox="0 0 1040 245" role="img" aria-labelledby="title desc">
+  <title id="title">休息期间，程序会禁止操作电脑</title>
+  <desc id="desc">包括切屏（切换桌面或全屏空间）、切换应用、通过 Dock 或菜单栏操作其他应用、隐藏程序、提前关闭休息提示以及退出程序。切屏覆盖效果受 macOS 行为影响，不能保证阻止所有桌面切换手势。请等待倒计时结束后再继续使用。</desc>
+  <rect x="1" y="1" width="1038" height="243" rx="14" fill="#fff4f4" stroke="#efb4b4" stroke-width="2"/>
   <g font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" fill="#c62828">
-    <text x="28" y="47" font-size="26" font-weight="700">休息期间禁止操作电脑</text>
-    <text x="28" y="86" font-size="21" font-weight="600">包括切换桌面／屏幕、切换应用等操作。</text>
-    <text x="28" y="121" font-size="21">请离开座位活动，等待倒计时结束后再继续使用。</text>
+    <text x="28" y="47" font-size="26" font-weight="700">休息期间，程序会禁止操作电脑</text>
+    <text x="28" y="86" font-size="21" font-weight="600">包括切屏（切换桌面或全屏空间）、切换应用、通过 Dock 或菜单栏操作其他应用，</text>
+    <text x="28" y="121" font-size="21" font-weight="600">以及隐藏程序、提前关闭休息提示、退出程序。</text>
+    <text x="28" y="167" font-size="21">请离开座位活动，等待倒计时结束后再继续使用。</text>
+    <text x="28" y="211" font-size="17">切屏覆盖效果受 macOS 行为影响，不能保证阻止所有桌面切换手势。</text>
   </g>
 </svg>
