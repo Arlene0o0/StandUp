@@ -1,0 +1,11 @@
+# 插件运行入口；源代码与运行配置分开管理。
+version = 1
+name = "StandUp"
+
+[setup]
+script = ""
+
+[[actions]]
+name = "Run"
+icon = "run"
+command = "./script/build_and_run.sh"
