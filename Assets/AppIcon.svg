@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#25C9B9"/>
+      <stop offset="1" stop-color="#087D87"/>
+    </linearGradient>
+    <clipPath id="tile"><rect x="80" y="80" width="864" height="864" rx="192"/></clipPath>
+  </defs>
+  <rect x="80" y="92" width="864" height="864" rx="192" fill="#064D58" opacity="0.12"/>
+  <rect x="80" y="80" width="864" height="864" rx="192" fill="url(#teal)"/>
+  <circle cx="798" cy="224" r="160" fill="#FFFFFF" opacity="0.06" clip-path="url(#tile)"/>
+  <circle cx="448" cy="306" r="56" fill="#FFFFFF"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="58" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M448 418 L448 594"/>
+    <path d="M448 450 L332 376 L278 284"/>
+    <path d="M448 450 L564 376 L620 284"/>
+    <path d="M448 584 L378 716 L338 796"/>
+    <path d="M448 584 L520 716 L558 796"/>
+  </g>
+  <circle cx="734" cy="720" r="112" fill="#086C75" opacity="0.20"/>
+  <circle cx="734" cy="708" r="112" fill="#FFFFFF"/>
+  <circle cx="734" cy="708" r="86" fill="#F5BC65"/>
+  <g fill="none" stroke="#155C62" stroke-width="15" stroke-linecap="round">
+    <path d="M734 655 L734 708 L769 730"/>
+  </g>
+  <circle cx="734" cy="708" r="10" fill="#155C62"/>
+</svg>
